@@ -1,0 +1,33 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.product {
+    border: solid 1px rgba(0, 0, 0, 0.5);
+}
+
+.card-product {
+    font-weight: bold;
+    text-align: center;
+}
+
+.add-to-cart {
+    background-color: rgb(224 224 224);
+    border-left: solid rgb(228 93 93);
+    background-color: 224, 224, 224;
+    text-align: center;
+}
+
+h1 {
+    font-size: xx-large;
+}
+
+.shop-now {
+    border: solid 1px black;
+    text-decoration: none;
+    color: #08080b;
+}
+
+.move-top {
+    text-align: end;
+}
